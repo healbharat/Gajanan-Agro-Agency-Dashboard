@@ -1,0 +1,5 @@
+{
+  "name": "Gajanan Agro Agency Dashboard",
+  "description": "An all-in-one management software for Gajanan Agro Agency, featuring inventory control, sales tracking, billing, and an AI-powered agricultural advisor. This admin-only dashboard provides tools for data import/export, revenue analysis, and smart stock recommendations.",
+  "requestFramePermissions": []
+}
